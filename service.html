@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги О.А.З.И.С — селекция, испытания и анализ семян</title>
+    <meta name="description" content="Услуги компании О.А.З.И.С: ускоренная селекция, перенос признаков в сорта, полевые испытания, лабораторный анализ и селекция под заказ.">
+    <!-- Страница пока только для проверки в VS Code: canonical, og и sitemap добавим перед публикацией -->
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/services.css">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+
+    <script src="js/include.js" defer></script>
+    <script src="js/cookie.js" defer></script>
+    <script src="js/services.js" defer></script>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <!-- ========== ПЕРВЫЙ БЛОК ========== -->
+        <section class="services-main">
+            <img class="services-main-fon" src="resource/Base_page/base1-converted.webp" alt="Опытные поля О.А.З.И.С">
+            <div class="services-main-text">
+                <h1>Наши услуги</h1>
+                <p>Помогаем выводить сорта быстрее, проверять их точнее и вкладываться в селекцию с понятным результатом.</p>
+            </div>
+        </section>
+
+        <!-- ========== ВКЛАДКИ С УСЛУГАМИ ========== -->
+        <section class="services-block">
+            <!-- ВРЕМЕННЫЙ ТЕКСТ по образцу haplotech.com/services. Заменить на услуги О.А.З.И.С -->
+
+            <div class="services-tabs" role="tablist" aria-label="Направления услуг">
+                <button class="services-tab is-active" type="button" role="tab"
+                        id="tab-breeding" aria-controls="panel-breeding" aria-selected="true">
+                    Селекция
+                </button>
+                <button class="services-tab" type="button" role="tab"
+                        id="tab-testing" aria-controls="panel-testing" aria-selected="false">
+                    Испытания и анализ
+                </button>
+                <button class="services-tab" type="button" role="tab"
+                        id="tab-order" aria-controls="panel-order" aria-selected="false">
+                    Селекция под заказ
+                </button>
+            </div>
+
+            <!-- Вкладка 1 -->
+            <div class="services-panel is-active" role="tabpanel" id="panel-breeding" aria-labelledby="tab-breeding">
+                <div class="services-panel-head">
+                    <h2>Селекция</h2>
+                    <p>Короче цикл — быстрее новый сорт.</p>
+                </div>
+                <div class="services-cards">
+                    <article class="services-card">
+                        <h3>Получение чистых линий за один шаг</h3>
+                        <p>Создаём однородные (гомозиготные) линии рапса, ячменя и пшеницы методом удвоенных гаплоидов. Вместо 6–8 поколений самоопыления — одно поколение. Работаем от семян до семян или от семян до зародышей.</p>
+                    </article>
+                    <article class="services-card">
+                        <h3>Перенос нужных признаков в ваши сорта</h3>
+                        <p>Добавляем в ваш лучший материал ценные признаки: устойчивость, качество, урожайность. Отбор ведём по ДНК-маркерам или по внешним признакам растений.</p>
+                    </article>
+                    <article class="services-card">
+                        <h3>Ускоренное выращивание поколений</h3>
+                        <p>Выращиваем несколько поколений в год в контролируемых условиях. Подходит для создания популяций методом потомства одного семени и поддерживает другие селекционные проекты.</p>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Вкладка 2 -->
+            <div class="services-panel" role="tabpanel" id="panel-testing" aria-labelledby="tab-testing" hidden>
+                <div class="services-panel-head">
+                    <h2>Испытания и анализ</h2>
+                    <p>Точные данные — меньше ошибок при отборе.</p>
+                </div>
+                <div class="services-cards">
+                    <article class="services-card">
+                        <h3>Полевые испытания</h3>
+                        <p>Проверяем сорта и гибриды в поле с упором на качество данных: подсолнечник, рапс, зерновые, бобовые, кукуруза. Опыты закладываем на нескольких площадках.</p>
+                    </article>
+                    <article class="services-card">
+                        <h3>Лабораторный анализ</h3>
+                        <p>Определяем состав и свойства зерна и семян: экспресс-анализ в ИК-спектре (NIR), жидкостная хроматография (ВЭЖХ), спектрофотометрия, анализ изображений, определение масличности и другое.</p>
+                    </article>
+                    <article class="services-card">
+                        <h3>Анализ по ДНК-маркерам</h3>
+                        <p>Проверяем растения на наличие нужных генов, чтобы отбирать лучшие формы ещё до цветения. Работаем своими силами и вместе с проверенными лабораториями.</p>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Вкладка 3 -->
+            <div class="services-panel" role="tabpanel" id="panel-order" aria-labelledby="tab-order" hidden>
+                <div class="services-panel-head">
+                    <h2>Селекция под заказ</h2>
+                    <p>Максимальная отдача от вложений в селекцию.</p>
+                </div>
+                <div class="services-cards services-cards-single">
+                    <article class="services-card">
+                        <h3>Полный цикл или отдельные этапы</h3>
+                        <p>Берём на себя всё: от постановки задачи, бюджета и схемы работ до получения результата. Можно заказать и отдельный этап.</p>
+                        <ul class="services-steps">
+                            <li>Обсуждаем ваши цели</li>
+                            <li>Составляем план и предварительный бюджет — бесплатно</li>
+                            <li>Выполняем работы и передаём результат</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ПРИЗЫВ СВЯЗАТЬСЯ ========== -->
+        <section class="services-cta">
+            <h2>Обсудим ваш проект?</h2>
+            <p>Расскажите о задаче — подготовим план и предварительный бюджет.</p>
+            <a class="services-cta-button" href="contacts.html">Связаться с нами</a>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+</body>
+</html>
